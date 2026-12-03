@@ -1,0 +1,27 @@
+.interest-form {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.interest-form .field {
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+.interest-form button {
+  min-height: 2.75rem;
+}
+
+#catalog {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid blue;
+}
