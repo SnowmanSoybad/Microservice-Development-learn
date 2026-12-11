@@ -1,11 +1,13 @@
 <!doctype html>
 <html lang="th">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ร้านอุปกรณ์การเรียน</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
+
 <body>
   <header>
     <h1>ร้านอุปกรณ์การเรียน</h1>
@@ -21,7 +23,8 @@
         <h3>สมุดบันทึก</h3>
         <p class="price">ราคา 129 บาท</p>
         <label for="quantity-notebook">จำนวนสมุดบันทึก (1–99 ชิ้น)</label>
-        <input id="quantity-notebook" class="quantity-input" type="number" min="1" max="99" step="1" value="1" aria-describedby="error-notebook">
+        <input id="quantity-notebook" class="quantity-input" type="number" min="1" max="99" step="1" value="1"
+          aria-describedby="error-notebook">
         <p id="error-notebook" class="field-error" aria-live="polite"></p>
         <button type="button" data-add-product="notebook">ใส่ในตะกร้า</button>
       </article>
@@ -29,7 +32,8 @@
         <h3>ปากกาสีน้ำเงิน</h3>
         <p class="price">ราคา 25 บาท</p>
         <label for="quantity-pen">จำนวนปากกา (1–99 ชิ้น)</label>
-        <input id="quantity-pen" class="quantity-input" type="number" min="1" max="99" step="1" value="1" aria-describedby="error-pen">
+        <input id="quantity-pen" class="quantity-input" type="number" min="1" max="99" step="1" value="1"
+          aria-describedby="error-pen">
         <p id="error-pen" class="field-error" aria-live="polite"></p>
         <button type="button" data-add-product="pen">ใส่ในตะกร้า</button>
       </article>
@@ -64,4 +68,5 @@
   </main>
   <script type="module" src="/week2/cart.js"></script>
 </body>
+
 </html>

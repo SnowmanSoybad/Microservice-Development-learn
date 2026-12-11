@@ -1,3 +1,11 @@
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+
 .interest-form {
   display: flex;
   align-items: flex-end;
@@ -16,12 +24,5 @@
 
 #catalog {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-}
-
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-select:focus-visible {
-  outline: 3px solid blue;
+  grid-template-columns: repeat(2, 1fr);
 }
