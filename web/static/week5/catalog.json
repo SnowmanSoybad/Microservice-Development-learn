@@ -1,0 +1,16 @@
+[
+    {
+        "id": "court-01",
+        "name": "สนามแบดมินตัน 1",
+        "unitPriceSatang": 15000,
+        "hour": 1,
+        "available": true
+    },
+    {
+        "id": "court-02",
+        "name": "สนามแบดมินตัน 2",
+        "unitPriceSatang": 20000,
+        "hour": 1,
+        "available": false
+    }
+]
